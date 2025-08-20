@@ -38,14 +38,14 @@ function App() {
             throw new Error('Function not implemented.');
           } }/>} />
 
-          <Route path="ListasChequeo" element={<ListasChequeoRecibidas  />} />
+          <Route path="listasChequeo" element={<ListasChequeoRecibidas  />} />
           <Route path="detalleListasChequeo" element={<DetalleListaChequeo />} />
           <Route path="crearListasChequeo" element={<ListaChequeo onSubmit={function (datos: { id: number; id_usuario: number; usuario_nombre: string; fecha: string; hora: string; modelo: string; marca: string; soat: string; tecnico: string; kilometraje: string; }): void {
             throw new Error('Function not implemented.');
           } } />} />
 
 
-          <Route path="Reportes" element={<ListasReportes />} />
+          <Route path="reportes" element={<ListasReportes />} />
           <Route path="detalleReportes" element={<DetalleReporte />} />
           <Route path="crearReportes" element={<Reportes onSubmit={function (datos: { id_reporte: number; id_usuario: number; nombre_usuario: string; cargo: string; cedula: string; fecha: string; lugar: string; descripcion: string; imagen: string; archivos: string; estado: string | null; }): void {
             throw new Error('Function not implemented.');
